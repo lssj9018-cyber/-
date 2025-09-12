@@ -277,3 +277,14 @@
     border-radius: 0;
   }
 }
+
+@media screen and (max-width:480px) {
+  /* 각 섹션 아래 여백 절반
+  .section-title 절반
+
+  엘사반정 절반 / 위아래 여백 절반
+  뉴스 안쪽 여백 줄이기 /  요소들간에 여백 줄이기
+  버튼 60% 줄이기
+  footer 위 흰색 여백 절반
+  */
+}
